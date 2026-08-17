@@ -34,3 +34,10 @@
 
 ### Fixed
 - Conflicto de puerto 443 entre Traefik (websecure) y Nginx: removido el puerto websecure del Service de Traefik
+
+## [0.5.0] - 2026-08-17
+### Added
+- Política de Clasificación de Datos (3 niveles) con matriz de controles
+- Threat Model STRIDE con mitigaciones documentadas
+- Hardening: UFW activado (puertos 22, 443, 8000 permitidos, resto denegado por defecto)
+- Documento de rotación de secretos simulada
