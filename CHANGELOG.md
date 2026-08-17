@@ -13,3 +13,13 @@
 - Orders API: creación de pedidos con cálculo automático de total
 - Secrets de Kubernetes para credenciales de BD y llave de cifrado
 - Probes (readiness/liveness) y límites de recursos en los 3 microservicios
+
+## [0.3.0] - 2026-08-17
+### Added
+- Ingress de Kubernetes (Traefik) exponiendo /api/catalog, /api/orders, /api/customers
+- Módulo Legado: Apache + PHP + MariaDB (puerto 8080)
+- Endpoint /legacy/inventory.php con 20 registros de inventario
+- Scripts SQL reproducibles (schema.sql para PostgreSQL y MariaDB)
+
+### Fixed
+- Conflicto de puerto 80 entre Apache y Traefik: Apache movido a puerto 8080
