@@ -23,3 +23,14 @@
 
 ### Fixed
 - Conflicto de puerto 80 entre Apache y Traefik: Apache movido a puerto 8080
+
+## [0.4.0] - 2026-08-17
+### Added
+- Nginx reverse proxy con TLS autofirmado (certificado self-signed)
+- Redirección HTTP (8000) -> HTTPS (443)
+- Rutas /api/* -> Ingress K8s, /legacy/* -> Apache
+- Compresión gzip habilitada
+- Bitácora de la sesión iniciada
+
+### Fixed
+- Conflicto de puerto 443 entre Traefik (websecure) y Nginx: removido el puerto websecure del Service de Traefik
